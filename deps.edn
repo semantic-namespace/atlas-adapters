@@ -1,0 +1,16 @@
+;; atlas's adapters to other libraries and formats. atlas core is pinned by
+;; sha; none of the bridged libraries is a dependency: an adapter reads their
+;; data, or resolves them lazily when a project has them.
+{:paths ["src"]
+ :deps {io.github.semantic-namespace/atlas
+        {:git/url "https://github.com/semantic-namespace/atlas"
+         :git/sha "1dc2ce2da8c5ce0d09f81ca5fe03aaadd58ea64e"
+         :deps/root "core"}
+        org.clojure/data.json {:mvn/version "2.5.1"}}
+ :aliases
+ {:test {:extra-paths ["test"]
+         :extra-deps {lambdaisland/kaocha {:mvn/version "1.87.1366"}}
+         :main-opts ["-m" "kaocha.runner"]}
+  ;; atlas core from a sibling checkout instead of the pin:
+  ;; clojure -M:local:test
+  :local {:override-deps {io.github.semantic-namespace/atlas {:local/root "../atlas/core"}}}}}

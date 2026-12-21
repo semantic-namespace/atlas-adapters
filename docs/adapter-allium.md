@@ -1,11 +1,11 @@
 # Allium Adapter (Design)
 
 > **Status: Design — not yet implemented.** Outcome of the grain-todo-list
-> import work ([adapter-grain-import.md](adapter-grain-import.md)): the
+> import work ([adapter-grain-import.md](https://github.com/semantic-namespace/atlas/blob/main/docs/adapter-grain-import.md)): the
 > imported app carries [Allium](https://github.com/juxt/allium) behavioral
 > specs (`spec/*.allium`, 928 lines covering its full command surface), and
 > this doc records how Atlas should integrate with them. Companion:
-> [adapter-grain.md](adapter-grain.md).
+> [adapter-grain.md](https://github.com/semantic-namespace/atlas/blob/main/docs/adapter-grain.md).
 >
 > **Follow-up:** [atlas-allium-boundaries.md](atlas-allium-boundaries.md)
 > refines this design — the definable/specifiable boundary turns out to be
@@ -76,7 +76,7 @@ versioned). Each has its own drift check; together they triangulate:
 
 - `weed` — spec ↔ code (allium's)
 - `verify!` / observed-vs-declared — registry ↔ runtime (atlas's, see
-  [adapter-grain.md](adapter-grain.md))
+  [adapter-grain.md](https://github.com/semantic-namespace/atlas/blob/main/docs/adapter-grain.md))
 - **spec-coverage** (new, cheap): every allium rule has an
   `:rule/implemented-by` command entity and every command has a rule —
   registry ↔ spec, an ordinary atlas invariant over type-refs.
@@ -176,7 +176,7 @@ Ownership split:
    spec-coverage invariant, the `logged-in` orphan annotated as
    spec-justified.
 4. user-service conversion to atlas defs
-   ([adapter-grain-import.md](adapter-grain-import.md) follow-up) — by then
+   ([adapter-grain-import.md](https://github.com/semantic-namespace/atlas/blob/main/docs/adapter-grain-import.md) follow-up) — by then
    encoding contracts, not just structure.
 
 Open decision: type naming — `:atlas/allium-rule` (notation-honest,

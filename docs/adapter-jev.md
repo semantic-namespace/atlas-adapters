@@ -11,7 +11,7 @@
 > the worked example in [Second realization](#worked-example-a-second-realization-of-the-ci-gate)
 > as the experiment that would decide it.
 >
-> Companion: [decision-semantics.md](decision-semantics.md),
+> Companion: [decision-semantics.md](https://github.com/semantic-namespace/atlas/blob/main/docs/decision-semantics.md),
 > [adapter-orc-execution-bridge.md](adapter-orc-execution-bridge.md).
 
 Jev is a "System One Model": it takes program state and returns a **typed
